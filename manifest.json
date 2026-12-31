@@ -1,0 +1,8 @@
+{
+  "package": "kanti_tts",
+  "name": "Kanti Tiny Offline Audio for Cards",
+  "author": "Kanti AI",
+  "homepage": "https://kantiai.com",
+  "conflicts": [],
+  "min_point_version": 231000
+}
