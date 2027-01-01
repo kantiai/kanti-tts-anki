@@ -1,6 +1,6 @@
 # Kanti Tiny for Anki
 
-Hear every card. A small English voice that speaks offline, 254 KB.
+Hear every card. A small English voice that speaks offline.
 
 **[Hear it](https://kantiai.com/?utm_source=anki&utm_medium=listing)**: type a sentence and listen in your browser.
 
