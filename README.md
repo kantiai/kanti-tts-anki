@@ -24,7 +24,7 @@ Select a hundred notes and give them all audio in one step. The voice is made on
 
 ## What we ran
 
-The packaged file in Anki 26.11 on macOS, with no window: basic, cloze and picture-only notes, a second run, undo and redo. The voice matches the reference on 50 of 50 sentences. The Windows and Linux libraries are inside and we have not run them in Anki, so please open an issue if one does not start.
+The packaged file of 1.0.2 in Anki 26.11 on macOS, with no window: basic, cloze and picture-only notes, a second run, undo and redo. 1.0.4 changes only the voice libraries. The packaged one for Apple silicon matches the reference on 50 of 50 sentences. The Windows and Linux libraries are inside and we have not run them in Anki, so please open an issue if one does not start.
 
 ## More
 
